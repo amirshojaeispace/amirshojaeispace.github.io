@@ -1,22 +1,30 @@
 # Miro Shojaei — Selected Projects
 
-A concise portfolio of collaborative work across applied AI, voice agents, chatbots, custom web development, e-commerce and digital content.
+A portfolio of digital products and project examples across applied AI, voice agents, chatbots, custom websites, e-commerce and digital content.
 
 **Live portfolio:** https://amirshojaeispace.github.io/
 
 ## Project categories
 - AI products and intelligent systems: Opera24, NovaArch, Hooshyar AI, AnyGap and Materal
 - Custom websites: corporate, industrial, healthcare, B2B and e-commerce projects
-- Template-based websites: Nnewme and Petshopbama
+- Additional web projects: Nnewme and Petshopbama
 - Conversational AI: Amirkabir and Bargh chatbot demos
+- Content and digital presence: Bloomeek
 
-## Delivery approach
-Projects are delivered collaboratively. Individual responsibilities vary by engagement. Solutions can be scoped and adapted to a client's requirements, from websites and online stores to AI agents, chatbot systems and content production.
+## Capabilities
+I use modern AI tools, development platforms and digital technologies to independently design, build and deliver solutions such as:
+- AI agents, business workflow automation and AI-powered phone assistants
+- Voice interfaces with speech-to-text and text-to-speech
+- Custom chatbots and multi-model LLM platforms
+- AI-powered data tools and API integrations
+- Custom business websites, web applications and e-commerce stores
+- Digital content production and social media support
+
+Solutions can be tailored to the client's goals, workflows and technical requirements.
 
 ## Notes
-- The Amirkabir and Bargh chatbot demo links may be unavailable because their hosting/service subscriptions have not yet been renewed.
-- Some project descriptions are intentionally concise where only a reference URL or project category was provided.
-- External websites and demos are third-party project references; their availability and content may change.
+- The Amirkabir and Bargh chatbot demo links may be temporarily unavailable because their hosting/service subscriptions have not yet been renewed.
+- External websites and demos are project references; their availability and content may change.
 
 ## Built with
 - HTML
